@@ -24,8 +24,7 @@ jobs:
       - name: 下载 usque
         run: |
           set -euo pipefail
-          VER=$(curl -sL https://api.github.com/repos/Diniboy1123/usque/releases/latest \
-                | jq -r '.tag_name' | sed 's/^v//')
+          VER="5.0.0"
           echo "usque 版本 $VER"
           curl -sL -o usque.zip \
             "https://github.com/Diniboy1123/usque/releases/download/v${VER}/usque_${VER}_linux_amd64.zip"
